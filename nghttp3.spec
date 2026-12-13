@@ -38,7 +38,7 @@ QPACK.
 Summary:	Header files for nghttp3 library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki nghttp3
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
 
 %description devel
 Header files for nghttp3 library.
@@ -50,7 +50,7 @@ Pliki nagłówkowe biblioteki nghttp3.
 Summary:	Static nghttp3 library
 Summary(pl.UTF-8):	Statyczna biblioteka nghttp3
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static nghttp3 library.
